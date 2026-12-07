@@ -85,13 +85,13 @@ A Claude Code plugin for Korean outreach email: eight skills for first contact, 
 
 Claude Code 플러그인으로 (스킬과 경비원 모두)
 ```
-/plugin marketplace add mandeun/korean-outreach-mail
+/plugin marketplace add yoo-jaewon/korean-outreach-mail
 /plugin install korean-outreach-mail@korean-outreach-mail
 ```
 
 스킬만 (경비원은 오지 않습니다)
 ```
-npx skills add mandeun/korean-outreach-mail
+npx skills add yoo-jaewon/korean-outreach-mail
 ```
 
 말투 검사기와 경비원은 파이썬 3 표준 라이브러리만 씁니다. 링크를 첨부 문서로 바꾸는 도구만 `pip install python-docx` 가 필요합니다.

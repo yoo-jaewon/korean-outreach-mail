@@ -1,3 +1,5 @@
+<img src="assets/hackon-logo.png" alt="HACK:ON" width="88">
+
 # 협력 메일 꾸러미 (korean-outreach-mail)
 
 기관·기업·학교·가게에 협력과 후원을 부탁하고, 답장에 대응하고, 결과를 보고하는 한국어 메일을 Claude Code 가 사람이 쓴 것처럼 쓰게 하는 스킬 8개와, 메일이 나가기 직전에 막아 주는 경비원입니다.

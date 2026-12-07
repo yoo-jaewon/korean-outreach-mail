@@ -85,13 +85,13 @@ A Claude Code plugin for Korean outreach email: eight skills for first contact, 
 
 Claude Code 플러그인으로 (스킬과 경비원 모두)
 ```
-/plugin marketplace add OWNER/korean-outreach-mail
+/plugin marketplace add mandeun/korean-outreach-mail
 /plugin install korean-outreach-mail@korean-outreach-mail
 ```
 
 스킬만 (경비원은 오지 않습니다)
 ```
-npx skills add OWNER/korean-outreach-mail
+npx skills add mandeun/korean-outreach-mail
 ```
 
 말투 검사기와 경비원은 파이썬 3 표준 라이브러리만 씁니다. 링크를 첨부 문서로 바꾸는 도구만 `pip install python-docx` 가 필요합니다.
@@ -109,6 +109,10 @@ python3 skills/mail-final-check/scripts/tone_check.py --self-test
 ```
 
 변이 검사(mutate.py)는 경비원의 각 부분을 일부러 망가뜨린 사본으로 시험을 돌려, 시험이 그 고장을 잡는지 봅니다. 통과만 하고 아무것도 지키지 않는 시험을 막기 위해서입니다.
+
+## 만든 사람
+
+HACK:ON 운영자. 학생 해커톤 HACK:ON 을 운영하며 쓴 메일에서 나온 방식입니다.
 
 ## 라이선스
 

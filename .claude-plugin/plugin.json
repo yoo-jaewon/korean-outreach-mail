@@ -16,5 +16,8 @@
   "hooks": "./hooks/hooks.json",
   "network": {
     "hosts": []
+  },
+  "author": {
+    "name": "HACK:ON 운영자"
   }
 }

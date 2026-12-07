@@ -1,0 +1,17 @@
+{
+  "name": "korean-outreach-mail",
+  "owner": { "name": "OWNER" },
+  "metadata": {
+    "description": "한국어 협력·후원 메일 스킬과 보내기 전 경비원",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "korean-outreach-mail",
+      "source": "./",
+      "description": "기관·기업·학교·가게에 협력과 후원을 부탁하고, 답장에 대응하고, 결과를 보고하는 한국어 메일 스킬 8개와 보내기 전 경비원 훅",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

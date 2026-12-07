@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*__(send_message|send_email|send_draft|reply|reply_all|forward|create_draft|update_draft)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/send_guard.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

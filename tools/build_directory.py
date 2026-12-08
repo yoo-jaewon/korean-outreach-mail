@@ -101,6 +101,8 @@ def build(dest):
     (dest / LEDGER_MD).write_text(ledger_markdown(), encoding="utf-8")
     (dest / "README.md").write_text(README, encoding="utf-8")
     shutil.copy(ROOT / "LICENSE", dest / "LICENSE")
+    # 목록 아이콘. 처음 제출할 때 한 번만 정해진다 (512-2048px 정사각 PNG)
+    shutil.copy(ROOT / "assets" / "hackon-logo.png", dest / ".claude-plugin" / "icon.png")
 
 
 def same_tree(a, b):
@@ -121,7 +123,7 @@ def main():
         print("directory/ 는 원본과 같다.")
         return
     build(out)
-    left = [p for p in out.rglob("*") if p.is_file() and p.suffix not in (".md", ".json", "") ]
+    left = [p for p in out.rglob("*") if p.is_file() and p.suffix not in (".md", ".json", ".png", "") ]
     if left:
         sys.exit(f"디렉토리 판에 들어가면 안 되는 파일: {left}")
     print(f"만듦: {out}")

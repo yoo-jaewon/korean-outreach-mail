@@ -36,6 +36,7 @@ NOTE = (
 
 PLUGIN = {
     "name": "korean-outreach-mail",
+    "displayName": "협력 메일 꾸러미",
     "description": "기관·기업·학교·가게에 협력과 후원을 부탁하고, 답장에 대응하고, "
                    "결과를 보고하는 한국어 메일 스킬 8개. 들어온 메일을 훑어 한 건씩 답장 초안까지 같이 끝낸다.",
     "version": "0.1.0",
@@ -44,6 +45,8 @@ PLUGIN = {
     "author": {"name": "Jaewon Yoo"},
     "homepage": REPO,
     "repository": REPO,
+    "supportUrl": REPO + "/issues",
+    "documentationUrl": REPO + "#readme",
 }
 
 README = f"""# 협력 메일 꾸러미 (디렉토리 판)

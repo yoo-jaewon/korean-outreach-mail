@@ -39,6 +39,28 @@ A Claude Code plugin for Korean outreach email: eight skills for first contact, 
 - 실제로 할 수 있는 돌려줄 것만 적습니다. 축원, 느낌표, 허락하는 말투를 뺍니다.
 - 초안을 보여 주고 멈춥니다. "보내"를 듣기 전에는 보내지 않습니다.
 
+## In English
+
+What it is. Eight Claude Code skills and one PreToolUse hook. They help Claude write Korean partnership and sponsorship email the way a careful junior person would write to someone senior: short, factual, one request per mail, and no AI-sounding blessings.
+
+Where the rules came from. We collected 68 pairs of Claude drafts and the human edits made to them while running HACK:ON, a Seoul hackathon organizer. The edit we made most often was cutting things that were not needed.
+
+The pre-send guard. The hook runs before any mail send, reply, forward or draft tool call. It blocks four things:
+- Blind-copy recipients.
+- Link-shaped text in the body. The Gmail connector rewrites body links into google.com redirect URLs.
+- txt or csv attachments. Korean text breaks on the receiving side.
+- Sends without a clear "send" from the human.
+
+If the hook itself errors, it fails open, so it is a seatbelt and not a reason to skip review.
+
+Install (Claude Code):
+```
+/plugin marketplace add yoo-jaewon/korean-outreach-mail
+/plugin install korean-outreach-mail@korean-outreach-mail
+```
+
+Tests. The hook has unit tests plus mutation tests (`python3 tests/mutate.py`). Each part of the guard is broken on purpose to confirm that a test fails.
+
 ## 어디서 나온 방식인가
 
 대학생 창업가가 학생 해커톤을 운영하면서 기관·대학·기업·가게 담당자와 주고받은 메일에서 나왔습니다. 그 과정에서 후원사 4곳이 함께했고, 16곳이 행사 소식을 직접 올려 주었습니다. 결과 보고를 받은 곳들은 답장에서 메일의 정성을 짚었습니다.
